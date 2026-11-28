@@ -1,0 +1,20 @@
+{
+  "name": "quotes-button",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@12.22.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-quotes.mjs",
+    "check-links": "node scripts/check-links.mjs",
+    "check": "pnpm test && pnpm run validate",
+    "serve": "python3 -m http.server 4173 --directory ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

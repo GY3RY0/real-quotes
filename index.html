@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A GitHub Pages site with one button that shows new useful quotes from real people, random backgrounds, emojis, and source links.">
+    <meta name="color-scheme" content="light">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+    <title>Useful quotes · one click at a time</title>
+    <link rel="stylesheet" href="./assets/styles.css">
+    <script type="module" src="./assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to quote</a>
+
+    <main id="main" class="card" aria-labelledby="page-title">
+      <header class="header">
+        <p class="eyebrow">GitHub Pages · no backend</p>
+        <h1 id="page-title">Useful quotes</h1>
+        <p class="intro">One button. A new verified real-person quote, a random background, and a source you can check.</p>
+      </header>
+
+      <section id="quote-output" class="quote-output" aria-live="polite" aria-atomic="true" aria-busy="true" aria-labelledby="page-title">
+        <p id="emoji" class="emoji" aria-hidden="true" hidden>🤔</p>
+        <blockquote id="quote-text" class="quote-text" cite="https://www.gutenberg.org/files/1656/1656-h/1656-h.htm">
+          The unexamined life is not worth living.
+        </blockquote>
+        <p class="attribution">
+          <cite id="person" class="person">Socrates</cite>
+          <span id="source-context" class="source-context">Plato, 38a</span>
+          <cite id="source-title" class="source-title">Apology</cite>
+        </p>
+        <p id="why-useful" class="why-useful">Encourages self-examination instead of drifting through life without reflecting.</p>
+        <p class="meta-line"><span id="topic" class="topic">self-knowledge</span> <span id="source-date" class="source-date"></span></p>
+        <p class="source-line">
+          <a id="source-link" class="source-link" href="https://www.gutenberg.org/files/1656/1656-h/1656-h.htm" target="_blank" rel="noopener noreferrer">Open original source</a>
+        </p>
+      </section>
+
+      <div class="controls">
+        <button id="next-quote" type="button" class="next-quote" disabled aria-describedby="progress quote-status">
+          Show another quote
+        </button>
+        <p id="progress" class="progress" aria-live="polite">0 of 0 quotes · 0 of 0 backgrounds</p>
+      </div>
+
+      <p id="quote-status" class="status" role="status" aria-live="polite"></p>
+      <noscript>
+        <p class="noscript">JavaScript is required for the button. The fallback quote above is real and sourced; random backgrounds and non-repeating selection need JavaScript.</p>
+      </noscript>
+    </main>
+
+    <footer class="footer">
+      <p>Quotes are source-linked; verify exact wording and reuse rights before publishing. Decorative emojis and backgrounds are not part of the quote.</p>
+      <p><a href="./CONTRIBUTING.md">Source and contribution policy</a> · <a href="./README.md">Documentation</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "socrates-unexamined-life",
+    "text": "The unexamined life is not worth living.",
+    "person": "Socrates",
+    "sourceTitle": "Apology",
+    "sourceType": "ancient-dialogue",
+    "sourceUrl": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+    "sourceDate": "-399",
+    "sourceContext": "Plato, 38a",
+    "topic": "self-knowledge",
+    "whyUseful": "Encourages self-examination instead of drifting through life without reflecting.",
+    "language": "en",
+    "emoji": "🤔",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Ancient source and public-domain translation; verify translation and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "aristotle-educated-mind",
+    "text": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
+    "person": "Aristotle",
+    "sourceTitle": "Nicomachean Ethics",
+    "sourceType": "philosophy",
+    "sourceUrl": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+    "sourceDate": "c. 350 BCE",
+    "sourceContext": "Book I, Chapter 5",
+    "topic": "critical-thinking",
+    "whyUseful": "Helps separate considering an idea from committing to it.",
+    "language": "en",
+    "emoji": "🧠",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Ancient source; translation and local reuse rules should be checked before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "marcus-aurelius-be-one",
+    "text": "Waste no more time arguing about what a good man should be. Be one.",
+    "person": "Marcus Aurelius",
+    "sourceTitle": "Meditations",
+    "sourceType": "philosophy",
+    "sourceUrl": "https://www.gutenberg.org/files/2680/2680-h/2680-h.htm",
+    "sourceDate": "c. 170–180",
+    "sourceContext": "Book II",
+    "topic": "action",
+    "whyUseful": "Turns values into conduct rather than leaving them as opinions.",
+    "language": "en",
+    "emoji": "🛡️",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Ancient source; translation and local reuse rules should be checked before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/2680/2680-h/2680-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "franklin-knowledge-investment",
+    "text": "An investment in knowledge pays the best interest.",
+    "person": "Benjamin Franklin",
+    "sourceTitle": "Poor Richard's Almanack",
+    "sourceType": "almanac",
+    "sourceUrl": "https://www.gutenberg.org/files/43794/43794-h/43794-h.htm",
+    "sourceDate": "1758",
+    "sourceContext": "Poor Richard's Almanack, 1758",
+    "topic": "learning",
+    "whyUseful": "Frames learning as an investment with lasting returns.",
+    "language": "en",
+    "emoji": "📚",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/43794/43794-h/43794-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "franklin-well-done",
+    "text": "Well done is better than well said.",
+    "person": "Benjamin Franklin",
+    "sourceTitle": "Poor Richard's Almanack",
+    "sourceType": "almanac",
+    "sourceUrl": "https://www.gutenberg.org/files/43794/43794-h/43794-h.htm",
+    "sourceDate": "1758",
+    "sourceContext": "Poor Richard's Almanack",
+    "topic": "action",
+    "whyUseful": "Favors demonstrated results over empty praise.",
+    "language": "en",
+    "emoji": "✅",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/43794/43794-h/43794-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "thoreau-live-deliberately",
+    "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.",
+    "person": "Henry David Thoreau",
+    "sourceTitle": "Walden",
+    "sourceType": "nonfiction",
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+    "sourceDate": "1854",
+    "sourceContext": "Where I Lived, and What I Lived For",
+    "topic": "intentional-living",
+    "whyUseful": "Makes intentional living and learning from experience explicit.",
+    "language": "en",
+    "emoji": "🌲",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "emerson-genius",
+    "text": "To believe your own thought, to believe that what is true for you in your private heart is true for all men, that is genius.",
+    "person": "Ralph Waldo Emerson",
+    "sourceTitle": "Self-Reliance",
+    "sourceType": "essay",
+    "sourceUrl": "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm",
+    "sourceDate": "1841",
+    "sourceContext": "Self-Reliance",
+    "topic": "self-trust",
+    "whyUseful": "Supports independent judgment instead of blindly copying others.",
+    "language": "en",
+    "emoji": "🌟",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "emerson-enthusiasm",
+    "text": "Nothing great was ever achieved without enthusiasm.",
+    "person": "Ralph Waldo Emerson",
+    "sourceTitle": "Self-Reliance",
+    "sourceType": "essay",
+    "sourceUrl": "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm",
+    "sourceDate": "1841",
+    "sourceContext": "Self-Reliance",
+    "topic": "motivation",
+    "whyUseful": "Highlights energy as a practical ingredient of meaningful achievement.",
+    "language": "en",
+    "emoji": "🔥",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "shakespeare-true-to-self",
+    "text": "This above all: to thine own self be true, And it must follow, as the night the day, Thou canst not then be false to any man.",
+    "person": "William Shakespeare",
+    "sourceTitle": "Hamlet",
+    "sourceType": "play",
+    "sourceUrl": "https://www.gutenberg.org/files/1524/1524-h/1524-h.htm",
+    "sourceDate": "c. 1599–1602",
+    "sourceContext": "Act I, Scene 3",
+    "topic": "integrity",
+    "whyUseful": "Suggests honesty with oneself supports honesty with others.",
+    "language": "en",
+    "emoji": "🎭",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/1524/1524-h/1524-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "shakespeare-brevity",
+    "text": "Brevity is the soul of wit.",
+    "person": "William Shakespeare",
+    "sourceTitle": "Hamlet",
+    "sourceType": "play",
+    "sourceUrl": "https://www.gutenberg.org/files/1524/1524-h/1524-h.htm",
+    "sourceDate": "c. 1599–1602",
+    "sourceContext": "Act II, Scene 2",
+    "topic": "communication",
+    "whyUseful": "Supports clear, concise expression.",
+    "language": "en",
+    "emoji": "✂️",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/1524/1524-h/1524-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "twain-right-word",
+    "text": "The difference between the almost right word and the right word is really a large matter. 'tis the difference between the lightning bug and the lightning.",
+    "person": "Mark Twain",
+    "sourceTitle": "Fenimore Cooper's Literary Offenses",
+    "sourceType": "essay",
+    "sourceUrl": "https://www.gutenberg.org/files/3179/3179-h/3179-h.htm",
+    "sourceDate": "1901",
+    "sourceContext": "Fenimore Cooper's Literary Offenses",
+    "topic": "communication",
+    "whyUseful": "Shows why precise wording matters.",
+    "language": "en",
+    "emoji": "⚡",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/3179/3179-h/3179-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "dickinson-forever-nows",
+    "text": "Forever is composed of Nows.",
+    "person": "Emily Dickinson",
+    "sourceTitle": "Poems by Emily Dickinson",
+    "sourceType": "poetry",
+    "sourceUrl": "https://www.gutenberg.org/files/12242/12242-h/12242-h.htm",
+    "sourceDate": "1890",
+    "sourceContext": "Emily Dickinson poetry",
+    "topic": "time",
+    "whyUseful": "Suggests that lasting outcomes are built from present moments.",
+    "language": "en",
+    "emoji": "⏳",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact poem edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/12242/12242-h/12242-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "tolstoy-patience-time",
+    "text": "The two most powerful warriors are patience and time.",
+    "person": "Leo Tolstoy",
+    "sourceTitle": "The Death of Ivan Ilyich and Other Stories",
+    "sourceType": "fiction",
+    "sourceUrl": "https://www.gutenberg.org/files/22857/22857-h/22857-h.htm",
+    "sourceDate": "1886",
+    "sourceContext": "The Death of Ivan Ilyich",
+    "topic": "patience",
+    "whyUseful": "Reminds readers that durable results often require patience.",
+    "language": "en",
+    "emoji": "🕰️",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/22857/22857-h/22857-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  },
+  {
+    "id": "austen-forgive-pride",
+    "text": "I could easily forgive his pride, if he had not mortified mine.",
+    "person": "Jane Austen",
+    "sourceTitle": "Pride and Prejudice",
+    "sourceType": "fiction",
+    "sourceUrl": "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+    "sourceDate": "1813",
+    "sourceContext": "Chapter 34",
+    "topic": "relationships",
+    "whyUseful": "Clarifies that forgiveness does not require accepting disrespect.",
+    "language": "en",
+    "emoji": "🕊️",
+    "reuse": {
+      "status": "public-domain",
+      "license": "Public domain",
+      "notice": "Public-domain source; verify exact edition and local rules before reuse."
+    },
+    "verification": {
+      "status": "source-linked",
+      "checkedAt": null,
+      "evidenceUrl": "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+      "notes": "Real-person attribution and source link recorded; exact wording and reuse should be checked against the linked source before publishing."
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "midnight",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
+    "backgroundColor": "#0f172a",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "teal-depth",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #042f2e 0%, #0f766e 55%, #2dd4bf 100%)",
+    "backgroundColor": "#042f2e",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "plum",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #3b0764 0%, #7e22ce 55%, #d8b4fe 100%)",
+    "backgroundColor": "#3b0764",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "forest",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #052e16 0%, #166534 55%, #86efac 100%)",
+    "backgroundColor": "#052e16",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "sunset",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #7c2d12 0%, #ea580c 55%, #fde68a 100%)",
+    "backgroundColor": "#7c2d12",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "paper",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)",
+    "backgroundColor": "#f8fafc",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "slate",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+    "backgroundColor": "#334155",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "rose",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #4c0519 0%, #be123c 55%, #fecdd3 100%)",
+    "backgroundColor": "#4c0519",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "indigo",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #1e1b4b 0%, #4f46e5 55%, #c7d2fe 100%)",
+    "backgroundColor": "#1e1b4b",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "copper",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #431407 0%, #a16207 55%, #fef3c7 100%)",
+    "backgroundColor": "#431407",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "sea",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #082f49 0%, #0369a1 55%, #bae6fd 100%)",
+    "backgroundColor": "#082f49",
+    "license": "Original CSS; no third-party asset"
+  },
+  {
+    "id": "mono",
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #111827 0%, #374151 55%, #e5e7eb 100%)",
+    "backgroundColor": "#111827",
+    "license": "Original CSS; no third-party asset"
+  }
+]
